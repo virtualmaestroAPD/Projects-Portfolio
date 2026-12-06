@@ -1,0 +1,362 @@
+UNITS=INCH
+H optimize n staggered n
+$0 $NONE$
+$1 +9V0
+$2 +Vin
+$3 Audio_J1
+$4 Audio_J2
+$5 GND
+$6 L_Speaker_O
+$7 Mic_In
+$8 Mic_Out
+$9 NetC1_1
+$10 NetC2_1
+$11 NetC3_1
+$12 NetC4_1
+$13 NetC5_1
+$14 NetC6_1
+$15 NetC6_2
+$16 NetC7_1
+$17 NetC7_2
+$18 NetC8_1
+$19 NetC9_1
+$20 NetC10_1
+$21 NetC11_1
+$22 NetC11_2
+$23 NetC13_1
+$24 NetC13_2
+$25 NetPot2_1
+$26 NetPot2_3
+$27 NetR2_2
+$28 NetR6_2
+$29 NetR9_2
+$30 NetR14_2
+$31 NetR15_2
+$32 NetR16_2
+$33 NetR20_2
+$34 Out_L
+$35 Out_R
+$36 R_Speaker_O
+#
+#Netlist points
+#
+0 0.0143701 2.9778556 2.7728962 B e e staggered 0 0 0
+0 0.0143701 3.290454 2.6728962 B e e staggered 0 0 0
+0 0.0143701 3.290454 2.7728962 B e e staggered 0 0 0
+0 0.0177166 2.402712 1.2102216 B e e staggered 0 0 0
+0 0.0177166 2.402712 1.3102216 B e e staggered 0 0 0
+0 0.0177166 2.402712 1.4102216 B e e staggered 0 0 0
+0 0.0177166 2.102712 1.2102216 B e e staggered 0 0 0
+0 0.0177166 2.102712 1.3102216 B e e staggered 0 0 0
+0 0.0177166 2.102712 1.4102216 B e e staggered 0 0 0
+0 0.058 1.15 1.15 B e e staggered 0 0 0
+0 0.058 4.85 1.15 B e e staggered 0 0 0
+0 0.058 4.85 3.85 B e e staggered 0 0 0
+0 0.058 1.15 3.85 B e e staggered 0 0 0
+0 0.0143701 3.6019224 3.532354 B e e staggered 0 0 0
+0 0.0143701 3.9145208 3.432354 B e e staggered 0 0 0
+0 0.0143701 3.9145208 3.532354 B e e staggered 0 0 0
+0 0.0177166 2.830218 2.8702308 B e e staggered 0 0 0
+0 0.0177166 2.830218 2.9702308 B e e staggered 0 0 0
+0 0.0177166 2.830218 3.0702308 B e e staggered 0 0 0
+0 0.0177166 2.530218 3.2702308 B e e staggered 0 0 0
+0 0.0177166 2.530218 3.3702308 B e e staggered 0 0 0
+0 0.0177166 2.530218 3.4702308 B e e staggered 0 0 0
+1 0.0253937 3.7944856 1.5815852 B e e staggered 0 0 0
+1 0.015 2.3813758 3.1818616 B e e staggered 0 0 0
+1 0.017 3.6791796 1.9500128 B e e staggered 0 0 0
+1 0.0143701 3.290454 2.5728962 B e e staggered 0 0 0
+1 0.0177166 2.102712 1.5102216 B e e staggered 0 0 0
+1 0.017 3.9515 1.95 B e e staggered 0 0 0
+1 0.015 1.9549954 1.4995916 B e e staggered 0 0 0
+1 0.015 4.1 1.6 B e e staggered 0 0 0
+1 0.0143701 3.9145208 3.332354 B e e staggered 0 0 0
+1 0.0167323 3.25 1.65 B e e staggered 0 0 0
+1 0.0167323 2.9133748 1.6629632 B e e staggered 0 0 0
+1 0.0167323 1.7837046 1.1622562 B e e staggered 0 0 0
+1 0.0167323 1.85 3 B e e staggered 0 0 0
+1 0.0167323 3.380218 3.3202308 B e e staggered 0 0 0
+1 0.0177166 2.530218 3.1702308 B e e staggered 0 0 0
+2 0.0253937 3.5944856 1.5815852 B e e staggered 0 0 0
+2 0.015 3.5870828 1.3151404 B e e staggered 0 0 0
+2 0.0177166 3.7 1.1 B e e staggered 0 0 0
+3 0.0177166 1.1 1.95 B e e staggered 0 0 0
+3 0.015 1.3434722 1.9 B e e staggered 0 0 0
+4 0.0177166 1.1 2.05 B e e staggered 0 0 0
+4 0.015 1.3434722 2.1611946 B e e staggered 0 0 0
+5 0.0253937 3.6944856 1.5815852 B e e staggered 0 0 0
+5 0.015 2.3813758 2.9818616 B e e staggered 0 0 0
+5 0.017 3.4821796 1.9500128 B e e staggered 0 0 0
+5 0.015 3.4870828 1.3151404 B e e staggered 0 0 0
+5 0.0177166 3.9 1.1 B e e staggered 0 0 0
+5 0.0177166 3.8 1.1 B e e staggered 0 0 0
+5 0.0143701 2.9778556 2.4728962 B e e staggered 0 0 0
+5 0.0143701 2.9778556 2.6728962 B e e staggered 0 0 0
+5 0.0177166 2.402712 1.5102216 B e e staggered 0 0 0
+5 0.0167323 3.1532676 2.2209676 B e e staggered 0 0 0
+5 0.0167323 4.05 2.338991 B e e staggered 0 0 0
+5 0.015 2.130218 3.3202308 B e e staggered 0 0 0
+5 0.017 4.1485 1.95 B e e staggered 0 0 0
+5 0.015 1.9549954 1.2995916 B e e staggered 0 0 0
+5 0.015 4.2 1.6 B e e staggered 0 0 0
+5 0.0167323 3.845622 3.1087552 B e e staggered 0 0 0
+5 0.0167323 3.845622 2.9889564 B e e staggered 0 0 0
+5 0.0167323 3.1532676 2.3371238 B e e staggered 0 0 0
+5 0.0143701 3.6019224 3.232354 B e e staggered 0 0 0
+5 0.0143701 3.6019224 3.432354 B e e staggered 0 0 0
+5 0.015 2.3801104 2.3673454 B e e staggered 0 0 0
+5 0.0167323 2.909838 1.5539884 B e e staggered 0 0 0
+5 0.0167323 1.5973746 1.6538838 B e e staggered 0 0 0
+5 0.0167323 1.95 2.85 B e e staggered 0 0 0
+5 0.0167323 3.380218 3.1702308 B e e staggered 0 0 0
+5 0.0167323 3.7754524 3.6538824 B e e staggered 0 0 0
+5 0.0177166 2.830218 3.1702308 B e e staggered 0 0 0
+5 0.006 4.95 3.7 B e e staggered 0 0 0 v
+5 0.006 4.85 3.5 B e e staggered 0 0 0 v
+5 0.006 4.95 3.3 B e e staggered 0 0 0 v
+5 0.006 4.85 3.1 B e e staggered 0 0 0 v
+5 0.006 4.75 3.7 B e e staggered 0 0 0 v
+5 0.006 4.65 3.5 B e e staggered 0 0 0 v
+5 0.006 4.75 3.3 B e e staggered 0 0 0 v
+5 0.006 4.65 3.1 B e e staggered 0 0 0 v
+5 0.006 4.65 1.1 B e e staggered 0 0 0 v
+5 0.006 4.55 3.7 B e e staggered 0 0 0 v
+5 0.006 4.45 3.5 B e e staggered 0 0 0 v
+5 0.006 4.55 3.3 B e e staggered 0 0 0 v
+5 0.006 4.45 3.1 B e e staggered 0 0 0 v
+5 0.006 4.55 2.9 B e e staggered 0 0 0 v
+5 0.006 4.45 1.5 B e e staggered 0 0 0 v
+5 0.006 4.45 1.1 B e e staggered 0 0 0 v
+5 0.006 4.35 3.7 B e e staggered 0 0 0 v
+5 0.006 4.25 3.5 B e e staggered 0 0 0 v
+5 0.006 4.35 3.3 B e e staggered 0 0 0 v
+5 0.006 4.25 3.1 B e e staggered 0 0 0 v
+5 0.006 4.35 2.9 B e e staggered 0 0 0 v
+5 0.006 4.25 2.7 B e e staggered 0 0 0 v
+5 0.006 4.25 2.3 B e e staggered 0 0 0 v
+5 0.006 4.25 1.9 B e e staggered 0 0 0 v
+5 0.006 4.25 1.5 B e e staggered 0 0 0 v
+5 0.006 4.35 1.3 B e e staggered 0 0 0 v
+5 0.006 4.25 1.1 B e e staggered 0 0 0 v
+5 0.006 4.05 3.5 B e e staggered 0 0 0 v
+5 0.006 4.15 3.3 B e e staggered 0 0 0 v
+5 0.006 4.15 2.9 B e e staggered 0 0 0 v
+5 0.006 4.05 2.7 B e e staggered 0 0 0 v
+5 0.006 4.15 2.5 B e e staggered 0 0 0 v
+5 0.006 4.15 2.1 B e e staggered 0 0 0 v
+5 0.006 4.15 1.3 B e e staggered 0 0 0 v
+5 0.006 4.05 1.1 B e e staggered 0 0 0 v
+5 0.006 3.95 3.7 B e e staggered 0 0 0 v
+5 0.006 3.85 3.5 B e e staggered 0 0 0 v
+5 0.006 3.95 2.9 B e e staggered 0 0 0 v
+5 0.006 3.85 2.7 B e e staggered 0 0 0 v
+5 0.006 3.95 2.5 B e e staggered 0 0 0 v
+5 0.006 3.85 2.3 B e e staggered 0 0 0 v
+5 0.006 3.85 1.5 B e e staggered 0 0 0 v
+5 0.006 3.75 3.7 B e e staggered 0 0 0 v
+5 0.006 3.65 3.5 B e e staggered 0 0 0 v
+5 0.006 3.75 3.3 B e e staggered 0 0 0 v
+5 0.006 3.75 2.9 B e e staggered 0 0 0 v
+5 0.006 3.65 2.7 B e e staggered 0 0 0 v
+5 0.006 3.75 2.5 B e e staggered 0 0 0 v
+5 0.006 3.55 3.7 B e e staggered 0 0 0 v
+5 0.006 3.55 2.9 B e e staggered 0 0 0 v
+5 0.006 3.45 2.7 B e e staggered 0 0 0 v
+5 0.006 3.55 2.5 B e e staggered 0 0 0 v
+5 0.006 3.45 2.3 B e e staggered 0 0 0 v
+5 0.006 3.55 2.1 B e e staggered 0 0 0 v
+5 0.006 3.45 1.9 B e e staggered 0 0 0 v
+5 0.006 3.55 1.7 B e e staggered 0 0 0 v
+5 0.006 3.45 1.5 B e e staggered 0 0 0 v
+5 0.006 3.35 3.7 B e e staggered 0 0 0 v
+5 0.006 3.25 3.5 B e e staggered 0 0 0 v
+5 0.006 3.25 3.1 B e e staggered 0 0 0 v
+5 0.006 3.25 2.3 B e e staggered 0 0 0 v
+5 0.006 3.35 2.1 B e e staggered 0 0 0 v
+5 0.006 3.25 1.9 B e e staggered 0 0 0 v
+5 0.006 3.35 1.7 B e e staggered 0 0 0 v
+5 0.006 3.25 1.5 B e e staggered 0 0 0 v
+5 0.006 3.35 1.3 B e e staggered 0 0 0 v
+5 0.006 3.15 3.7 B e e staggered 0 0 0 v
+5 0.006 3.15 3.3 B e e staggered 0 0 0 v
+5 0.006 3.05 3.1 B e e staggered 0 0 0 v
+5 0.006 3.15 2.9 B e e staggered 0 0 0 v
+5 0.006 3.05 2.7 B e e staggered 0 0 0 v
+5 0.006 3.15 2.5 B e e staggered 0 0 0 v
+5 0.006 3.05 2.3 B e e staggered 0 0 0 v
+5 0.006 3.15 2.1 B e e staggered 0 0 0 v
+5 0.006 3.05 1.9 B e e staggered 0 0 0 v
+5 0.006 3.15 1.7 B e e staggered 0 0 0 v
+5 0.006 3.15 1.3 B e e staggered 0 0 0 v
+5 0.006 2.95 3.7 B e e staggered 0 0 0 v
+5 0.006 2.95 2.9 B e e staggered 0 0 0 v
+5 0.006 2.85 2.7 B e e staggered 0 0 0 v
+5 0.006 2.85 2.3 B e e staggered 0 0 0 v
+5 0.006 2.95 2.1 B e e staggered 0 0 0 v
+5 0.006 2.85 1.5 B e e staggered 0 0 0 v
+5 0.006 2.95 1.3 B e e staggered 0 0 0 v
+5 0.006 2.75 3.7 B e e staggered 0 0 0 v
+5 0.006 2.65 3.5 B e e staggered 0 0 0 v
+5 0.006 2.75 3.3 B e e staggered 0 0 0 v
+5 0.006 2.65 3.1 B e e staggered 0 0 0 v
+5 0.006 2.75 2.9 B e e staggered 0 0 0 v
+5 0.006 2.65 2.7 B e e staggered 0 0 0 v
+5 0.006 2.75 2.5 B e e staggered 0 0 0 v
+5 0.006 2.65 2.3 B e e staggered 0 0 0 v
+5 0.006 2.75 2.1 B e e staggered 0 0 0 v
+5 0.006 2.75 1.7 B e e staggered 0 0 0 v
+5 0.006 2.65 1.5 B e e staggered 0 0 0 v
+5 0.006 2.75 1.3 B e e staggered 0 0 0 v
+5 0.006 2.55 3.7 B e e staggered 0 0 0 v
+5 0.006 2.45 3.5 B e e staggered 0 0 0 v
+5 0.006 2.45 2.7 B e e staggered 0 0 0 v
+5 0.006 2.55 2.5 B e e staggered 0 0 0 v
+5 0.006 2.45 2.3 B e e staggered 0 0 0 v
+5 0.006 2.55 2.1 B e e staggered 0 0 0 v
+5 0.006 2.55 1.3 B e e staggered 0 0 0 v
+5 0.006 2.45 1.1 B e e staggered 0 0 0 v
+5 0.006 2.35 3.7 B e e staggered 0 0 0 v
+5 0.006 2.25 3.5 B e e staggered 0 0 0 v
+5 0.006 2.35 3.3 B e e staggered 0 0 0 v
+5 0.006 2.25 3.1 B e e staggered 0 0 0 v
+5 0.006 2.25 2.7 B e e staggered 0 0 0 v
+5 0.006 2.35 2.5 B e e staggered 0 0 0 v
+5 0.006 2.25 1.9 B e e staggered 0 0 0 v
+5 0.006 2.25 1.1 B e e staggered 0 0 0 v
+5 0.006 2.15 3.7 B e e staggered 0 0 0 v
+5 0.006 2.05 3.5 B e e staggered 0 0 0 v
+5 0.006 2.05 3.1 B e e staggered 0 0 0 v
+5 0.006 2.15 2.9 B e e staggered 0 0 0 v
+5 0.006 2.15 2.5 B e e staggered 0 0 0 v
+5 0.006 2.05 2.3 B e e staggered 0 0 0 v
+5 0.006 2.15 2.1 B e e staggered 0 0 0 v
+5 0.006 2.05 1.1 B e e staggered 0 0 0 v
+5 0.006 1.95 3.7 B e e staggered 0 0 0 v
+5 0.006 1.85 3.5 B e e staggered 0 0 0 v
+5 0.006 1.95 3.3 B e e staggered 0 0 0 v
+5 0.006 1.85 3.1 B e e staggered 0 0 0 v
+5 0.006 1.95 2.9 B e e staggered 0 0 0 v
+5 0.006 1.85 2.7 B e e staggered 0 0 0 v
+5 0.006 1.95 2.5 B e e staggered 0 0 0 v
+5 0.006 1.85 2.3 B e e staggered 0 0 0 v
+5 0.006 1.95 2.1 B e e staggered 0 0 0 v
+5 0.006 1.85 1.9 B e e staggered 0 0 0 v
+5 0.006 1.95 1.7 B e e staggered 0 0 0 v
+5 0.006 1.85 1.5 B e e staggered 0 0 0 v
+5 0.006 1.85 1.1 B e e staggered 0 0 0 v
+5 0.006 1.75 2.9 B e e staggered 0 0 0 v
+5 0.006 1.65 2.3 B e e staggered 0 0 0 v
+5 0.006 1.75 2.1 B e e staggered 0 0 0 v
+5 0.006 1.75 1.7 B e e staggered 0 0 0 v
+5 0.006 1.65 1.5 B e e staggered 0 0 0 v
+5 0.006 1.75 1.3 B e e staggered 0 0 0 v
+5 0.006 1.65 1.1 B e e staggered 0 0 0 v
+5 0.006 1.55 2.9 B e e staggered 0 0 0 v
+5 0.006 1.55 2.5 B e e staggered 0 0 0 v
+5 0.006 1.45 2.3 B e e staggered 0 0 0 v
+5 0.006 1.45 1.5 B e e staggered 0 0 0 v
+5 0.006 1.55 1.3 B e e staggered 0 0 0 v
+5 0.006 1.45 1.1 B e e staggered 0 0 0 v
+5 0.006 1.25 3.5 B e e staggered 0 0 0 v
+5 0.006 1.25 3.1 B e e staggered 0 0 0 v
+5 0.006 1.25 2.7 B e e staggered 0 0 0 v
+5 0.006 1.35 2.5 B e e staggered 0 0 0 v
+5 0.006 1.25 1.5 B e e staggered 0 0 0 v
+5 0.006 1.35 1.3 B e e staggered 0 0 0 v
+5 0.006 1.15 3.7 B e e staggered 0 0 0 v
+5 0.006 1.05 3.5 B e e staggered 0 0 0 v
+5 0.006 1.15 3.3 B e e staggered 0 0 0 v
+5 0.006 1.05 3.1 B e e staggered 0 0 0 v
+5 0.006 1.15 2.9 B e e staggered 0 0 0 v
+5 0.006 1.05 2.7 B e e staggered 0 0 0 v
+5 0.006 1.15 2.5 B e e staggered 0 0 0 v
+5 0.006 1.05 1.5 B e e staggered 0 0 0 v
+5 0.006 1.15 1.3 B e e staggered 0 0 0 v
+6 0.017 3.9433132 2.6170316 B e e staggered 0 0 0
+6 0.0177166 4.9 2.7 B e e staggered 0 0 0
+7 0.0177166 3.0543556 1.0854166 B e e staggered 0 0 0
+7 0.015 3.05 1.3 B e e staggered 0 0 0
+7 0.0167323 3.25 1.25 B e e staggered 0 0 0
+8 0.015 1.3872732 1.6038838 B e e staggered 0 0 0
+8 0.0177166 2.402712 1.8102216 B e e staggered 0 0 0
+8 0.0167323 2.4750944 1.886839 B e e staggered 0 0 0
+8 0.015 2.5016016 2.0470504 B e e staggered 0 0 0
+9 0.015 3.05 1.4 B e e staggered 0 0 0
+9 0.0167323 2.913375 1.7707638 B e e staggered 0 0 0
+10 0.0177166 2.402712 1.7102216 B e e staggered 0 0 0
+10 0.0167323 2.513375 1.7707638 B e e staggered 0 0 0
+10 0.0167323 2.8750944 1.886839 B e e staggered 0 0 0
+10 0.015 2.7016016 2.0470504 B e e staggered 0 0 0
+11 0.015 1.4434722 2.1611946 B e e staggered 0 0 0
+11 0.0167323 1.6 2.006875 B e e staggered 0 0 0
+12 0.015 1.4434722 1.9 B e e staggered 0 0 0
+12 0.0167323 1.6 1.9 B e e staggered 0 0 0
+13 0.015 1.3872732 1.7038838 B e e staggered 0 0 0
+13 0.0167323 1.6 1.7897812 B e e staggered 0 0 0
+14 0.0177166 2.102712 1.8102216 B e e staggered 0 0 0
+14 0.015 2.244545 2.0470504 B e e staggered 0 0 0
+14 0.0167323 2.1039518 1.9095856 B e e staggered 0 0 0
+15 0.015 2.344545 2.0470504 B e e staggered 0 0 0
+15 0.015 2.2801104 2.3673454 B e e staggered 0 0 0
+16 0.015 1.8518368 2.5018952 B e e staggered 0 0 0
+16 0.0167323 1.369137 2.9192348 B e e staggered 0 0 0
+16 0.0167323 1.480218 2.7202308 B e e staggered 0 0 0
+17 0.015 1.8518368 2.4018952 B e e staggered 0 0 0
+17 0.015 2.4801104 2.3673454 B e e staggered 0 0 0
+18 0.015 1.680218 3.1702308 B e e staggered 0 0 0
+18 0.015 2.030218 3.3202308 B e e staggered 0 0 0
+19 0.015 2.730218 2.5702308 B e e staggered 0 0 0
+19 0.0167323 2.526447 2.6228962 B e e staggered 0 0 0
+19 0.0177166 2.530218 2.8702308 B e e staggered 0 0 0
+20 0.015 3.4215172 3.644504 B e e staggered 0 0 0
+20 0.0167323 2.849076 3.5761464 B e e staggered 0 0 0
+20 0.0177166 2.830218 3.4702308 B e e staggered 0 0 0
+21 0.015 4.0213328 3.394144 B e e staggered 0 0 0
+21 0.017 4.0764552 3.0407096 B e e staggered 0 0 0
+21 0.0143701 3.9145208 3.232354 B e e staggered 0 0 0
+22 0.015 4.2213328 3.394144 B e e staggered 0 0 0
+22 0.0167323 4.1754524 3.6538824 B e e staggered 0 0 0
+23 0.017 3.7463132 2.6170316 B e e staggered 0 0 0
+23 0.0143701 3.290454 2.4728962 B e e staggered 0 0 0
+23 0.015 3.4766048 2.565373 B e e staggered 0 0 0
+24 0.0167323 3.65 2.338991 B e e staggered 0 0 0
+24 0.015 3.4766048 2.365373 B e e staggered 0 0 0
+25 0.015 1.680218 3.0702308 B e e staggered 0 0 0
+25 0.0167323 1.480218 3.1202308 B e e staggered 0 0 0
+25 0.0167323 1.6826856 2.7363872 B e e staggered 0 0 0
+26 0.015 1.680218 3.2702308 B e e staggered 0 0 0
+26 0.0167323 1.369137 3.3192348 B e e staggered 0 0 0
+26 0.0167323 2.030218 3.5702308 B e e staggered 0 0 0
+27 0.0177166 2.402712 1.6102216 B e e staggered 0 0 0
+27 0.0167323 2.5133748 1.6629632 B e e staggered 0 0 0
+27 0.0167323 2.509838 1.5539884 B e e staggered 0 0 0
+28 0.0177166 2.102712 1.7102216 B e e staggered 0 0 0
+28 0.0167323 2 2.006875 B e e staggered 0 0 0
+28 0.0167323 2 1.9 B e e staggered 0 0 0
+28 0.0167323 2 1.7897812 B e e staggered 0 0 0
+28 0.0167323 2.1039518 2.3095856 B e e staggered 0 0 0
+29 0.0177166 2.102712 1.6102216 B e e staggered 0 0 0
+29 0.0167323 1.7837046 1.5622562 B e e staggered 0 0 0
+29 0.0167323 1.9973746 1.6538838 B e e staggered 0 0 0
+30 0.0167323 2.0826856 2.7363872 B e e staggered 0 0 0
+30 0.0167323 2.126447 2.6228962 B e e staggered 0 0 0
+30 0.0177166 2.530218 2.9702308 B e e staggered 0 0 0
+31 0.0167323 2.430218 3.5702308 B e e staggered 0 0 0
+31 0.0167323 3.249076 3.5761464 B e e staggered 0 0 0
+31 0.0177166 2.830218 3.3702308 B e e staggered 0 0 0
+32 0.0167323 2.25 3 B e e staggered 0 0 0
+32 0.0167323 2.35 2.85 B e e staggered 0 0 0
+32 0.0177166 2.530218 3.0702308 B e e staggered 0 0 0
+33 0.0167323 2.980218 3.3202308 B e e staggered 0 0 0
+33 0.0167323 2.980218 3.1702308 B e e staggered 0 0 0
+33 0.0177166 2.830218 3.2702308 B e e staggered 0 0 0
+34 0.0143701 2.9778556 2.5728962 B e e staggered 0 0 0
+34 0.0167323 2.8032676 2.2209676 B e e staggered 0 0 0
+34 0.015 2.830218 2.5702308 B e e staggered 0 0 0
+34 0.0167323 2.8032676 2.3371238 B e e staggered 0 0 0
+35 0.015 3.4215172 3.544504 B e e staggered 0 0 0
+35 0.0167323 3.495622 3.1087552 B e e staggered 0 0 0
+35 0.0167323 3.495622 2.9889564 B e e staggered 0 0 0
+35 0.0143701 3.6019224 3.332354 B e e staggered 0 0 0
+36 0.017 4.2734552 3.0407096 B e e staggered 0 0 0
+36 0.0177166 4.9 2.8 B e e staggered 0 0 0

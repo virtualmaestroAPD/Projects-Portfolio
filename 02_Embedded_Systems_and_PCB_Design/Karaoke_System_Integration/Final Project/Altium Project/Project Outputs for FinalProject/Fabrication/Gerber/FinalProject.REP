@@ -1,0 +1,456 @@
+*************************************************************
+FileName = FinalProject.GBR
+AutoAperture = True
+*************************************************************
+Generating : Dielectric 3-4
+      File : FinalProject.3
+
+    Adding Layer      : Dielectric 3-4
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Dielectric 2-3
+      File : FinalProject.2
+
+    Adding Layer      : Dielectric 2-3
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Dielectric 1-2
+      File : FinalProject.1
+
+    Adding Layer      : Dielectric 1-2
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Multi-Layer
+      File : FinalProject.GML
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 15
+      File : FinalProject.GM15
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D65
+    D66
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 13
+      File : FinalProject.GM13
+
+    Adding Layer      : Mechanical 13
+
+
+Used DCodes :
+    D65
+*************************************************************
+
+*************************************************************
+Generating : Fabrication
+      File : FinalProject.GM30
+
+    Adding Layer      : Fabrication
+
+
+Used DCodes :
+    D10
+    D16
+    D31
+    D67
+    D68
+    D69
+    D70
+*************************************************************
+
+*************************************************************
+Generating : Bottom Designator
+      File : FinalProject.GM20
+
+    Adding Layer      : Bottom Designator
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Top Designator
+      File : FinalProject.GM19
+
+    Adding Layer      : Top Designator
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 2
+      File : FinalProject.GM2
+
+    Adding Layer      : Mechanical 2
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 1
+      File : FinalProject.GM1
+
+    Adding Layer      : Mechanical 1
+
+
+Used DCodes :
+    D10
+    D64
+*************************************************************
+
+*************************************************************
+Generating : Board Outline
+      File : FinalProject.GM29
+
+    Adding Layer      : Board Outline
+
+
+Used DCodes :
+    D64
+*************************************************************
+
+*************************************************************
+Generating : Keep-Out Layer
+      File : FinalProject.GKO
+
+    Adding Layer      : Keep-Out Layer
+
+
+Used DCodes :
+    D10
+    D64
+*************************************************************
+
+*************************************************************
+Generating : Bottom Overlay
+      File : FinalProject.GBO
+
+    Adding Layer      : Bottom Overlay
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Bottom Paste
+      File : FinalProject.GBP
+
+    Adding Layer      : Bottom Paste
+
+    Adding Layer      : M4 Bottom
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Bottom Solder
+      File : FinalProject.GBS
+
+    Adding Layer      : Bottom Solder
+
+    Adding Layer      : M4 Bottom
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+*************************************************************
+
+*************************************************************
+Generating : Top Solder
+      File : FinalProject.GTS
+
+    Adding Layer      : Top Solder
+
+    Adding Layer      : M1 Top
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+*************************************************************
+
+*************************************************************
+Generating : Top Paste
+      File : FinalProject.GTP
+
+    Adding Layer      : Top Paste
+
+    Adding Layer      : M1 Top
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Top Overlay
+      File : FinalProject.GTO
+
+    Adding Layer      : Top Overlay
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
+    D18
+*************************************************************
+
+*************************************************************
+Generating : Top Pad Master
+      File : FinalProject.GPT
+
+    Adding Layer      : M1 Top
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+*************************************************************
+
+*************************************************************
+Generating : Bottom Pad Master
+      File : FinalProject.GPB
+
+    Adding Layer      : M4 Bottom
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+*************************************************************
+
+*************************************************************
+Generating : M4 Bottom
+      File : FinalProject.GBL
+
+    Adding Layer      : M4 Bottom
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D17
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+*************************************************************
+
+*************************************************************
+Generating : M3 Layer 2
+      File : FinalProject.GP2
+
+    Adding Layer      : M3 Layer 2
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D17
+    D44
+    D45
+    D47
+    D48
+    D49
+    D50
+    D51
+    D53
+    D55
+    D56
+    D57
+    D58
+    D59
+    D60
+    D61
+    D62
+    D63
+*************************************************************
+
+*************************************************************
+Generating : M2 Plane 1
+      File : FinalProject.GP1
+
+    Adding Layer      : M2 Plane 1
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D17
+    D44
+    D45
+    D46
+    D47
+    D48
+    D49
+    D50
+    D51
+    D52
+    D53
+    D54
+    D55
+    D56
+    D57
+*************************************************************
+
+*************************************************************
+Generating : M1 Top
+      File : FinalProject.GTL
+
+    Adding Layer      : M1 Top
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D17
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : FinalProject.GD1
+
+    Adding Drill Pair : M1 Top-M4 Bottom
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D31
+    D71
+    D72
+    D73
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : FinalProject.GG1
+
+    Adding Drill Pair : M1 Top-M4 Bottom
+
+    Adding Layer      : Drill Guide
+
+
+Used DCodes :
+    D72
+*************************************************************
+
+*************************************************************
+Generating : Profile
+      File : FinalProject.GM
+
+
+Used DCodes :
+    D74
+*************************************************************
+

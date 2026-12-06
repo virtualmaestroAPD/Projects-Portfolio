@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [FinalProject.PrjPcb]
+   Generated File[FinalProject.TXT]
+   Generated File[FinalProject.DRL]
+   Generated File[FinalProject.LDP]
+   Generated File[FinalProject.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 7:28:55 PM On 11/10/2025

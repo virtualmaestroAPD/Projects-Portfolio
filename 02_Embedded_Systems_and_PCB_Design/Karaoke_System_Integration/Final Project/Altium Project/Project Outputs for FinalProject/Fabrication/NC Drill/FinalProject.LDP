@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\luiso\Downloads\GVSU Altium Project Template\FinalProject.PcbDoc
+LayersSetName=Top_Bot_Plated_Thru_Holes|DrillFile=finalproject-plated.txt|DrillLayers=gtl,gp1,gp2,gbl
+LayersSetName=Top_Bot_NonPlated_Thru_Holes|DrillFile=finalproject-nonplated.txt|DrillLayers=gtl,gp1,gp2,gbl

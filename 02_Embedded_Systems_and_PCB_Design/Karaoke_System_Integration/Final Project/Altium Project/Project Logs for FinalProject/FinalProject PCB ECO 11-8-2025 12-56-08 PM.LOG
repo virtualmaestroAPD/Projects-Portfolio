@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=NetC9_1 Pin=U2-1
+Removed Pin From Net: NetName=NetR14_2 Pin=U2-2
+Removed Pin From Net: NetName=NetR16_2 Pin=U2-3
+Added Pin To Net: NetName=NetR16_2 Pin=U2-5
+Added Pin To Net: NetName=NetR14_2 Pin=U2-6
+Added Pin To Net: NetName=NetC9_1 Pin=U2-7
+Added Member To Class: ClassName=FinalProject Member=Component C5 CAP Al Electrolytic Radial Thru 0.098"x0.197"
+Added Member To Class: ClassName=FinalProject Member=Component U1 IC OPAMP LM324n
+Added Room: Name=FinalProject

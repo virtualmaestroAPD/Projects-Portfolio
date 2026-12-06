@@ -1,0 +1,10 @@
+Output: Export STEP
+Type  : ExportSTEP
+From  : Variant [STANDARD CONFIG] of PCB Document [FinalProject.PcbDoc]
+   Generated File[FinalProject(STANDARD CONFIG).step]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 11:03:03 AM On 11/14/2025

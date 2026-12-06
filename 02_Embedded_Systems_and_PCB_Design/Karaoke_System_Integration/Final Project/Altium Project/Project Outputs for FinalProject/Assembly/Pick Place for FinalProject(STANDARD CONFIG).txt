@@ -1,0 +1,76 @@
+Altium Designer Pick and Place Locations
+C:\Users\luiso\Downloads\GVSU Altium Project Template\Project Outputs for FinalProject\Assembly\Pick Place for FinalProject(STANDARD CONFIG).txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       10/11/25
+Time:       21:29
+Revision:   Not in VersionControl
+Variant:    STANDARD CONFIG
+Units used: mil
+
+Designator Comment                                         Layer    Footprint                                              Center-X(mil) Center-Y(mil) Rotation Description                                                            
+C15        "CAP Ceramic Radial Thru 0.200""                TopLayer Radial_Ceram_Cap,_2_lead,_0.200"_Spacing               2381.376      3081.862      270      "Ceramic Capacitor 0.200" Pitch"                                       
+U1         "IC OPAMP LM324n"                               TopLayer DIP-14                                                 2252.712      1510.222      0        "IC OPAMP GP 4 CIRCUIT"                                                
+C5         "CAP Al Electrolytic Radial Thru 0.098"x0.197"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.197"_Diameter 1387.273      1653.884      270      "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.197" Diameter" 
+P1         "Header 2"                                      TopLayer HDR1X2                                                 1100.000      2000.000      90       "Header, 2-Pin"                                                        
+J1         Socket                                          TopLayer PIN1                                                   3054.356      1085.417      0        Socket                                                                 
+P3         "Header 3"                                      TopLayer HDR1X3                                                 3800.000      1100.000      0        "Header, 3-Pin"                                                        
+P2         "Header 2"                                      TopLayer HDR1X2                                                 4900.000      2750.000      90       "Header, 2-Pin"                                                        
+C2         "CAP Ceramic Radial Thru 0.200""                TopLayer Radial_Ceram_Cap,_2_lead,_0.200"_Spacing               2601.602      2047.050      180      "Ceramic Capacitor 0.200" Pitch"                                       
+U2         "IC OPAMP LM348N"                               TopLayer DIP-14                                                 2680.218      3170.231      0        "IC OPAMP GP 4 CIRCUIT"                                                
+R23        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       3850.000      2338.991      180      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R22        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       3975.452      3653.882      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R21        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       3180.218      3170.231      180      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R20        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       3180.218      3320.231      180      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R19        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       3049.076      3576.146      180      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R18        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       2326.447      2622.896      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R17        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       2150.000      2850.000      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R16        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       2050.000      3000.000      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R15        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       2230.218      3570.231      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R14        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       1882.686      2736.387      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R13        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       1480.218      2920.231      90       "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R12        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       1369.137      3119.235      90       "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R11        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       2103.952      2109.586      270      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R10        "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       1797.375      1653.884      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R9         "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       1783.705      1362.256      90       "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R8         "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       1800.000      1789.781      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R7         "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       1800.000      1900.000      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R6         "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       1800.000      2006.875      0        "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R5         "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       2675.094      1886.839      180      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R4         "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       2713.375      1770.764      180      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R3         "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       2709.838      1553.988      180      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R2         "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       2713.375      1662.963      180      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+R1         "RES 1/4W Carbon Axial Thru 0.400""             TopLayer Axial_Res,_1/4W_Standard,_0.400"                       3250.000      1450.000      270      "5% Tolerance 1/4W Carbon Axial Resistor"                              
+Pot2       "RES Potentiometer 3296"                        TopLayer POT_3296                                               1680.218      3170.231      180      "Bourns 3296 Potentiometer"                                            
+Pot1       "RES Potentiometer 3296"                        TopLayer POT_3296                                               2380.110      2367.345      270      "Bourns 3296 Potentiometer"                                            
+IC3        MC7809CTG                                       TopLayer TO254P482X997X2018-3P                                  3694.486      1581.585      0        "Integrated Circuit"                                                   
+IC2        LM386N-1                                        TopLayer DIP794W53P254L959H508Q8N                               3134.155      2622.896      0        "Integrated Circuit"                                                   
+IC1        LM386N-1                                        TopLayer DIP794W53P254L959H508Q8N                               3758.222      3382.354      0        "Integrated Circuit"                                                   
+FD8        "#4 Mounting Hole"                              TopLayer #4_Mounting_Hole-Footprint-1                           1150.000      1150.000      0        "#4 clearance hole, unplated."                                         
+FD7        "#4 Mounting Hole"                              TopLayer #4_Mounting_Hole-Footprint-1                           1150.000      3850.000      0        "#4 clearance hole, unplated."                                         
+FD2        "#4 Mounting Hole"                              TopLayer #4_Mounting_Hole-Footprint-1                           4850.000      3850.000      0        "#4 clearance hole, unplated."                                         
+FD1        "#4 Mounting Hole"                              TopLayer #4_Mounting_Hole-Footprint-1                           4850.000      1150.000      0        "#4 clearance hole, unplated."                                         
+D4         "DIODE 1N4148"                                  TopLayer DIODE_DO-41_0.350"                                     2978.268      2220.968      180      "Fast Swtiching Diode"                                                 
+D3         "DIODE 1N4148"                                  TopLayer DIODE_DO-41_0.350"                                     2978.268      2337.124      0        "Fast Swtiching Diode"                                                 
+D2         "DIODE 1N4148"                                  TopLayer DIODE_DO-41_0.350"                                     3670.622      2988.956      180      "Fast Swtiching Diode"                                                 
+D1         "DIODE 1N4148"                                  TopLayer DIODE_DO-41_0.350"                                     3670.622      3108.755      0        "Fast Swtiching Diode"                                                 
+C24        "CAP Al Electrolytic Radial Thru 0.098"x0.248"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.248"_Diameter 3537.083      1315.140      180      "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.248" Diameter" 
+C23        "CAP Al Electrolytic Radial Thru 0.098"x0.248"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.248"_Diameter 4150.000      1600.000      0        "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.248" Diameter" 
+C20        "CAP Al Electrolytic Radial Thru 0.197"x0.394"" TopLayer Radial_Al_Cap,_2_lead,_0.197"_Spacing,_0.394"_Diameter 3580.680      1950.013      180      "Aluminum Electrolytic Capacitor 0.197" Lead Spacing, 0.394" Diameter" 
+C19        "CAP Ceramic Radial Thru 0.200""                TopLayer Radial_Ceram_Cap,_2_lead,_0.200"_Spacing               1954.995      1399.592      270      "Ceramic Capacitor 0.200" Pitch"                                       
+C16        "CAP Al Electrolytic Radial Thru 0.197"x0.394"" TopLayer Radial_Al_Cap,_2_lead,_0.197"_Spacing,_0.394"_Diameter 4050.000      1950.000      0        "Aluminum Electrolytic Capacitor 0.197" Lead Spacing, 0.394" Diameter" 
+C14        "CAP Al Electrolytic Radial Thru 0.197"x0.394"" TopLayer Radial_Al_Cap,_2_lead,_0.197"_Spacing,_0.394"_Diameter 3844.813      2617.032      0        "Aluminum Electrolytic Capacitor 0.197" Lead Spacing, 0.394" Diameter" 
+C13        "CAP Ceramic Radial Thru 0.200""                TopLayer Radial_Ceram_Cap,_2_lead,_0.200"_Spacing               3476.605      2465.373      270      "Ceramic Capacitor 0.200" Pitch"                                       
+C12        "CAP Al Electrolytic Radial Thru 0.197"x0.394"" TopLayer Radial_Al_Cap,_2_lead,_0.197"_Spacing,_0.394"_Diameter 4174.955      3040.710      0        "Aluminum Electrolytic Capacitor 0.197" Lead Spacing, 0.394" Diameter" 
+C11        "CAP Ceramic Radial Thru 0.200""                TopLayer Radial_Ceram_Cap,_2_lead,_0.200"_Spacing               4121.333      3394.144      0        "Ceramic Capacitor 0.200" Pitch"                                       
+C10        "CAP Al Electrolytic Radial Thru 0.098"x0.197"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.197"_Diameter 3421.517      3594.504      270      "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.197" Diameter" 
+C9         "CAP Al Electrolytic Radial Thru 0.098"x0.197"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.197"_Diameter 2780.218      2570.231      0        "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.197" Diameter" 
+C8         "CAP Al Electrolytic Radial Thru 0.098"x0.248"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.248"_Diameter 2080.218      3320.231      0        "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.248" Diameter" 
+C7         "CAP Al Electrolytic Radial Thru 0.098"x0.197"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.197"_Diameter 1851.837      2451.895      270      "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.197" Diameter" 
+C6         "CAP Al Electrolytic Radial Thru 0.098"x0.197"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.197"_Diameter 2294.545      2047.050      0        "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.197" Diameter" 
+C4         "CAP Al Electrolytic Radial Thru 0.098"x0.197"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.197"_Diameter 1393.472      1900.000      180      "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.197" Diameter" 
+C3         "CAP Al Electrolytic Radial Thru 0.098"x0.197"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.197"_Diameter 1393.472      2161.195      180      "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.197" Diameter" 
+C1         "CAP Al Electrolytic Radial Thru 0.098"x0.248"" TopLayer Radial_Al_Cap,_2_lead,_0.098"_Spacing,_0.248"_Diameter 3050.000      1350.000      270      "Aluminum Electrolytic Capacitor 0.098" Lead Spacing, 0.248" Diameter" 
+FD6        "GVSU Logo"                                     TopLayer GVSU_Symbol_Only                                       -550.000      -700.000      0        "GVSU Logo (Several Symbols)"                                          

@@ -1,0 +1,25 @@
+UNITS=INCH
+#Layer_Color=9474304
+#
+#Feature symbol names
+#
+$0 r116
+
+#
+#Feature attribute names
+#
+@0 .geometry
+@1 .drill
+
+#
+#Feature attribute text strings
+#
+&0 Pad_Simple_X0.0000Y0.0000H116.0000C156.0000
+
+#
+#Layer features
+#
+P 1.15 1.15 0 P 0 0 ;0=0,1=1
+P 1.15 3.85 0 P 0 0 ;0=0,1=1
+P 4.85 1.15 0 P 0 0 ;0=0,1=1
+P 4.85 3.85 0 P 0 0 ;0=0,1=1

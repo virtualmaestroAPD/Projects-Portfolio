@@ -1,0 +1,752 @@
+UNITS=INCH
+#
+#Component attribute names
+#
+@0 .comp_mount_type
+@1 .comp_height
+@2 .no_pop
+@3 .comp_ignore
+@4 .comp_variant_list
+@5 .placement_layer
+
+#
+#Component attribute text strings
+#
+&0 m1_top
+
+# CMP 0
+CMP 12 2.3813758 3.0818616 90 N C15 CAP_Ceramic_Radial_Thru_0.200" ;0=2,1=0.3000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '0.1uF'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 2.3813758 3.1818616 90 N 36 11 1
+TOP 1 2.3813758 2.9818616 90 N 32 27 2
+#
+# CMP 1
+CMP 3 2.252712 1.5102216 0 N U1 IC_OPAMP_LM324n ;0=2,1=0.2000,5=0
+PRP ComponentLink1Description 'Data Sheet'
+PRP ComponentLink1URL 'https://www.ti.com/lit/ds/symlink/lm224.pdf'
+PRP Manufacturer 'Texas Instruments'
+PRP Manufacturer_P/N 'LM324N'
+PRP Price ''
+PRP Vendor 'Digi-Key'
+PRP Vendor_P/N '296-1391-5-ND'
+TOP 0 2.102712 1.8102216 0 N 23 2 1
+TOP 1 2.102712 1.7102216 0 N 9 3 2
+TOP 2 2.102712 1.6102216 0 N 8 2 3
+TOP 3 2.102712 1.5102216 0 N 36 14 4
+TOP 4 2.102712 1.4102216 0 N 0 18 5
+TOP 5 2.102712 1.3102216 0 N 0 17 6
+TOP 6 2.102712 1.2102216 0 N 0 16 7
+TOP 7 2.402712 1.2102216 0 N 0 25 8
+TOP 8 2.402712 1.3102216 0 N 0 24 9
+TOP 9 2.402712 1.4102216 0 N 0 20 10
+TOP 10 2.402712 1.5102216 0 N 32 20 11
+TOP 11 2.402712 1.6102216 0 N 10 2 12
+TOP 12 2.402712 1.7102216 0 N 27 2 13
+TOP 13 2.402712 1.8102216 0 N 29 3 14
+#
+# CMP 2
+CMP 9 1.3872732 1.6538838 90 N C5 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.197" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '1u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 1.3872732 1.7038838 90 N 24 1 1
+TOP 1 1.3872732 1.6038838 90 N 29 2 2
+#
+# CMP 3
+CMP 5 1.1 1.95 270 N P1 Header_2 ;0=2,1=0.0000,5=0
+PRP LatestRevisionDate '17-Jul-2002'
+PRP LatestRevisionNote 'Re-released for DXP Platform.'
+PRP Publisher 'Altium Limited'
+TOP 0 1.1 1.95 270 N 34 1 1
+TOP 1 1.1 2.05 270 N 33 1 2
+#
+# CMP 4
+CMP 7 3.0543556 1.0854166 0 N J1 Socket ;0=2,1=0.0000,5=0
+PRP LatestRevisionDate '17-Jul-2002'
+PRP LatestRevisionNote 'Re-released for DXP Platform.'
+PRP Publisher 'Altium Limited'
+TOP 0 3.0543556 1.0854166 0 N 30 2 1
+#
+# CMP 5
+CMP 6 3.7 1.1 0 N P3 Header_3 ;0=2,1=0.0000,5=0
+PRP LatestRevisionDate '17-Jul-2002'
+PRP LatestRevisionNote 'Re-released for DXP Platform.'
+PRP Publisher 'Altium Limited'
+TOP 0 3.7 1.1 0 N 35 1 1
+TOP 1 3.8 1.1 0 N 32 29 2
+TOP 2 3.9 1.1 0 N 32 30 3
+#
+# CMP 6
+CMP 5 4.9 2.7 270 N P2 Header_2 ;0=2,1=0.0000,5=0
+PRP LatestRevisionDate '17-Jul-2002'
+PRP LatestRevisionNote 'Re-released for DXP Platform.'
+PRP Publisher 'Altium Limited'
+TOP 0 4.9 2.7 270 N 31 0 1
+TOP 1 4.9 2.8 270 N 3 0 2
+#
+# CMP 7
+CMP 12 2.6016016 2.0470504 180 N C2 CAP_Ceramic_Radial_Thru_0.200" ;0=2,1=0.3000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '1000p'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 2.7016016 2.0470504 180 N 27 1 1
+TOP 1 2.5016016 2.0470504 180 N 29 1 2
+#
+# CMP 8
+CMP 3 2.680218 3.1702308 0 N U2 IC_OPAMP_LM348N ;0=2,1=0.2000,5=0
+PRP ComponentLink1Description 'Data Sheet'
+PRP ComponentLink1URL 'https://www.ti.com/lit/ds/slos058c/slos058c.pdf'
+PRP Manufacturer 'Texas Instruments'
+PRP Manufacturer_P/N 'LM348N'
+PRP Price ''
+PRP Vendor 'Digi-Key'
+PRP Vendor_P/N '296-12849-5-ND'
+TOP 0 2.530218 3.4702308 0 N 0 5 1
+TOP 1 2.530218 3.3702308 0 N 0 6 2
+TOP 2 2.530218 3.2702308 0 N 0 11 3
+TOP 3 2.530218 3.1702308 0 N 36 5 4
+TOP 4 2.530218 3.0702308 0 N 5 0 5
+TOP 5 2.530218 2.9702308 0 N 7 0 6
+TOP 6 2.530218 2.8702308 0 N 18 0 7
+TOP 7 2.830218 2.8702308 0 N 0 10 8
+TOP 8 2.830218 2.9702308 0 N 0 9 9
+TOP 9 2.830218 3.0702308 0 N 0 12 10
+TOP 10 2.830218 3.1702308 0 N 32 43 11
+TOP 11 2.830218 3.2702308 0 N 4 0 12
+TOP 12 2.830218 3.3702308 0 N 6 0 13
+TOP 13 2.830218 3.4702308 0 N 17 0 14
+#
+# CMP 9
+CMP 1 3.85 2.338991 180 N R23 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '10'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 4.05 2.338991 180 N 32 24 1
+TOP 1 3.65 2.338991 180 N 13 1 2
+#
+# CMP 10
+CMP 1 3.9754524 3.6538824 0 N R22 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '10'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 3.7754524 3.6538824 0 N 32 39 1
+TOP 1 4.1754524 3.6538824 0 N 15 0 2
+#
+# CMP 11
+CMP 1 3.180218 3.1702308 180 N R21 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '10k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 3.380218 3.1702308 180 N 32 35 1
+TOP 1 2.980218 3.1702308 180 N 4 1 2
+#
+# CMP 12
+CMP 1 3.180218 3.3202308 180 N R20 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '10k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 3.380218 3.3202308 180 N 36 6 1
+TOP 1 2.980218 3.3202308 180 N 4 2 2
+#
+# CMP 13
+CMP 1 3.049076 3.5761464 180 N R19 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '56k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 3.249076 3.5761464 180 N 6 1 1
+TOP 1 2.849076 3.5761464 180 N 17 1 2
+#
+# CMP 14
+CMP 1 2.326447 2.6228962 0 N R18 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '56k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 2.126447 2.6228962 0 N 7 1 1
+TOP 1 2.526447 2.6228962 0 N 18 1 2
+#
+# CMP 15
+CMP 1 2.15 2.85 0 N R17 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '10k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.95 2.85 0 N 32 34 1
+TOP 1 2.35 2.85 0 N 5 1 2
+#
+# CMP 16
+CMP 1 2.05 3 0 N R16 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '10k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.85 3 0 N 36 7 1
+TOP 1 2.25 3 0 N 5 2 2
+#
+# CMP 17
+CMP 1 2.230218 3.5702308 0 N R15 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '10k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 2.030218 3.5702308 0 N 11 0 1
+TOP 1 2.430218 3.5702308 0 N 6 2 2
+#
+# CMP 18
+CMP 1 1.8826856 2.7363872 0 N R14 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '10k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.6826856 2.7363872 0 N 12 0 1
+TOP 1 2.0826856 2.7363872 0 N 7 2 2
+#
+# CMP 19
+CMP 1 1.480218 2.9202308 270 N R13 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '22k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.480218 2.7202308 270 N 21 0 1
+TOP 1 1.480218 3.1202308 270 N 12 1 2
+#
+# CMP 20
+CMP 1 1.369137 3.1192348 270 N R12 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '22k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.369137 2.9192348 270 N 21 1 1
+TOP 1 1.369137 3.3192348 270 N 11 1 2
+#
+# CMP 21
+CMP 1 2.1039518 2.1095856 90 N R11 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '100k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 2.1039518 2.3095856 90 N 9 1 1
+TOP 1 2.1039518 1.9095856 90 N 23 0 2
+#
+# CMP 22
+CMP 1 1.7973746 1.6538838 0 N R10 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '100k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.5973746 1.6538838 0 N 32 33 1
+TOP 1 1.9973746 1.6538838 0 N 8 0 2
+#
+# CMP 23
+CMP 1 1.7837046 1.3622562 270 N R9 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '100k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.7837046 1.1622562 270 N 36 4 1
+TOP 1 1.7837046 1.5622562 270 N 8 1 2
+#
+# CMP 24
+CMP 1 1.8 1.7897812 0 N R8 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '10k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.6 1.7897812 0 N 24 0 1
+TOP 1 2 1.7897812 0 N 9 0 2
+#
+# CMP 25
+CMP 1 1.8 1.9 0 N R7 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '1M'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.6 1.9 0 N 25 0 1
+TOP 1 2 1.9 0 N 9 2 2
+#
+# CMP 26
+CMP 1 1.8 2.006875 0 N R6 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '1M'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.6 2.006875 0 N 26 0 1
+TOP 1 2 2.006875 0 N 9 4 2
+#
+# CMP 27
+CMP 1 2.6750944 1.886839 180 N R5 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '100k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 2.8750944 1.886839 180 N 27 0 1
+TOP 1 2.4750944 1.886839 180 N 29 0 2
+#
+# CMP 28
+CMP 1 2.713375 1.7707638 180 N R4 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '56k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 2.913375 1.7707638 180 N 28 0 1
+TOP 1 2.513375 1.7707638 180 N 27 3 2
+#
+# CMP 29
+CMP 1 2.709838 1.5539884 180 N R3 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '100k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 2.909838 1.5539884 180 N 32 38 1
+TOP 1 2.509838 1.5539884 180 N 10 0 2
+#
+# CMP 30
+CMP 1 2.7133748 1.6629632 180 N R2 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '100k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 2.9133748 1.6629632 180 N 36 1 1
+TOP 1 2.5133748 1.6629632 180 N 10 1 2
+#
+# CMP 31
+CMP 1 3.25 1.45 90 N R1 RES_1/4W_Carbon_Axial_Thru_0.400" ;0=2,1=0.0001,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '0.25W'
+PRP Price ''
+PRP Value '4.7k'
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 3.25 1.65 90 N 36 2 1
+TOP 1 3.25 1.25 90 N 30 0 2
+#
+# CMP 32
+CMP 8 1.680218 3.1702308 180 N Pot2 RES_Potentiometer_3296 ;0=2,1=0.0000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '*val*'
+PRP Price ''
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 1.680218 3.0702308 180 N 12 2 1
+TOP 1 1.680218 3.1702308 180 N 19 1 2
+TOP 2 1.680218 3.2702308 180 N 11 2 3
+#
+# CMP 33
+CMP 8 2.3801104 2.3673454 90 N Pot1 RES_Potentiometer_3296 ;0=2,1=0.0000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Power '*val*'
+PRP Price ''
+PRP Vendor ''
+PRP Vendor_P/N ''
+TOP 0 2.4801104 2.3673454 90 N 20 0 1
+TOP 1 2.3801104 2.3673454 90 N 32 37 2
+TOP 2 2.2801104 2.3673454 90 N 22 0 3
+#
+# CMP 34
+CMP 13 3.5944856 1.5815852 0 N IC3 MC7809CTG ;0=2,1=0.0000,5=0
+PRP Arrow_Part_Number 'MC7809CTG'
+PRP Arrow_Price/Stock 'https://www.arrow.com/en/products/mc7809ctg/on-semiconductor?utm_currency=USD&region=europe'
+PRP Datasheet_Link 'https://www.onsemi.com/pub/Collateral/MC7800-D.PDF'
+PRP Height '4.82mm'
+PRP Manufacturer_Name 'onsemi'
+PRP Manufacturer_Part_Number 'MC7809CTG'
+PRP Mouser_Part_Number '863-MC7809CTG'
+PRP Mouser_Price/Stock 'https://www.mouser.co.uk/ProductDetail/onsemi/MC7809CTG?qs=%252B9%2Fcbd0IE0RZOsET7SgWUA%3D%3D'
+TOP 0 3.5944856 1.5815852 0 N 35 2 1
+TOP 1 3.6944856 1.5815852 0 N 32 28 2
+TOP 2 3.7944856 1.5815852 0 N 36 10 3
+#
+# CMP 35
+CMP 4 3.1341548 2.6228962 0 N IC2 LM386N-1 ;0=2,1=0.0000,5=0
+PRP Arrow_Part_Number ''
+PRP Arrow_Price/Stock ''
+PRP Datasheet_Link 'https://www.ti.com/lit/ds/symlink/lm386.pdf?ts=1618981830930&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DLM386N-1%252FNOPB%2526keyMatch%253DLM386N-1%2526tisearch%253Dsearch-everything'
+PRP Height '5.08mm'
+PRP Manufacturer_Name 'Texas Instruments'
+PRP Manufacturer_Part_Number 'LM386N-1'
+PRP Mouser_Part_Number '926-LM386N-1'
+PRP Mouser_Price/Stock 'https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM386N-1?qs=QbsRYf82W3Gpu7TCrwcmkA%3D%3D'
+TOP 0 2.9778556 2.7728962 0 N 0 19 1
+TOP 1 2.9778556 2.6728962 0 N 32 21 2
+TOP 2 2.9778556 2.5728962 0 N 2 2 3
+TOP 3 2.9778556 2.4728962 0 N 32 25 4
+TOP 4 3.290454 2.4728962 0 N 14 1 5
+TOP 5 3.290454 2.5728962 0 N 36 9 6
+TOP 6 3.290454 2.6728962 0 N 0 14 7
+TOP 7 3.290454 2.7728962 0 N 0 15 8
+#
+# CMP 36
+CMP 4 3.7582216 3.382354 0 N IC1 LM386N-1 ;0=2,1=0.0000,5=0
+PRP Arrow_Part_Number ''
+PRP Arrow_Price/Stock ''
+PRP Datasheet_Link 'https://www.ti.com/lit/ds/symlink/lm386.pdf?ts=1618981830930&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DLM386N-1%252FNOPB%2526keyMatch%253DLM386N-1%2526tisearch%253Dsearch-everything'
+PRP Height '5.08mm'
+PRP Manufacturer_Name 'Texas Instruments'
+PRP Manufacturer_Part_Number 'LM386N-1'
+PRP Mouser_Part_Number '926-LM386N-1'
+PRP Mouser_Price/Stock 'https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM386N-1?qs=QbsRYf82W3Gpu7TCrwcmkA%3D%3D'
+TOP 0 3.6019224 3.532354 0 N 0 8 1
+TOP 1 3.6019224 3.432354 0 N 32 36 2
+TOP 2 3.6019224 3.332354 0 N 1 1 3
+TOP 3 3.6019224 3.232354 0 N 32 44 4
+TOP 4 3.9145208 3.232354 0 N 16 0 5
+TOP 5 3.9145208 3.332354 0 N 36 3 6
+TOP 6 3.9145208 3.432354 0 N 0 7 7
+TOP 7 3.9145208 3.532354 0 N 0 13 8
+#
+# CMP 37
+CMP 0 1.15 1.15 0 N FD8 #4_Mounting_Hole ;0=2,1=0.0000,5=0
+TOP 0 1.15 1.15 0 N 0 26 0
+#
+# CMP 38
+CMP 0 1.15 3.85 0 N FD7 #4_Mounting_Hole ;0=2,1=0.0000,5=0
+TOP 0 1.15 3.85 0 N 0 23 0
+#
+# CMP 39
+CMP 0 4.85 3.85 0 N FD2 #4_Mounting_Hole ;0=2,1=0.0000,5=0
+TOP 0 4.85 3.85 0 N 0 22 0
+#
+# CMP 40
+CMP 0 4.85 1.15 0 N FD1 #4_Mounting_Hole ;0=2,1=0.0000,5=0
+TOP 0 4.85 1.15 0 N 0 21 0
+#
+# CMP 41
+CMP 2 2.9782676 2.2209676 180 N D4 DIODE_1N4148 ;0=2,1=0.0000,5=0
+PRP ComponentLink1Description 'Data Sheet'
+PRP ComponentLink1URL 'https://www.diodes.com/assets/Datasheets/ds12019.pdf'
+PRP Manufacturer 'NTE Electronics, Inc'
+PRP Manufacturer_P/N '1N4148'
+PRP Price ''
+PRP Vendor 'Digi-Key'
+PRP Vendor_P/N '2368-1N4148-ND'
+TOP 0 3.1532676 2.2209676 180 N 32 19 1
+TOP 1 2.8032676 2.2209676 180 N 2 3 2
+#
+# CMP 42
+CMP 2 2.9782676 2.3371238 0 N D3 DIODE_1N4148 ;0=2,1=0.0000,5=0
+PRP ComponentLink1Description 'Data Sheet'
+PRP ComponentLink1URL 'https://www.diodes.com/assets/Datasheets/ds12019.pdf'
+PRP Manufacturer 'NTE Electronics, Inc'
+PRP Manufacturer_P/N '1N4148'
+PRP Price ''
+PRP Vendor 'Digi-Key'
+PRP Vendor_P/N '2368-1N4148-ND'
+TOP 0 2.8032676 2.3371238 0 N 2 1 1
+TOP 1 3.1532676 2.3371238 0 N 32 45 2
+#
+# CMP 43
+CMP 2 3.670622 2.9889564 180 N D2 DIODE_1N4148 ;0=2,1=0.0000,5=0
+PRP ComponentLink1Description 'Data Sheet'
+PRP ComponentLink1URL 'https://www.diodes.com/assets/Datasheets/ds12019.pdf'
+PRP Manufacturer 'NTE Electronics, Inc'
+PRP Manufacturer_P/N '1N4148'
+PRP Price ''
+PRP Vendor 'Digi-Key'
+PRP Vendor_P/N '2368-1N4148-ND'
+TOP 0 3.845622 2.9889564 180 N 32 40 1
+TOP 1 3.495622 2.9889564 180 N 1 0 2
+#
+# CMP 44
+CMP 2 3.670622 3.1087552 0 N D1 DIODE_1N4148 ;0=2,1=0.0000,5=0
+PRP ComponentLink1Description 'Data Sheet'
+PRP ComponentLink1URL 'https://www.diodes.com/assets/Datasheets/ds12019.pdf'
+PRP Manufacturer 'NTE Electronics, Inc'
+PRP Manufacturer_P/N '1N4148'
+PRP Price ''
+PRP Vendor 'Digi-Key'
+PRP Vendor_P/N '2368-1N4148-ND'
+TOP 0 3.495622 3.1087552 0 N 1 3 1
+TOP 1 3.845622 3.1087552 0 N 32 41 2
+#
+# CMP 45
+CMP 10 3.5370828 1.3151404 180 N C24 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.248" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '10u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 3.5870828 1.3151404 180 N 35 3 1
+TOP 1 3.4870828 1.3151404 180 N 32 31 2
+#
+# CMP 46
+CMP 10 4.15 1.6 0 N C23 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.248" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '10u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 4.1 1.6 0 N 36 13 1
+TOP 1 4.2 1.6 0 N 32 42 2
+#
+# CMP 47
+CMP 11 3.5806796 1.9500128 180 N C20 CAP_Al_Electrolytic_Radial_Thru_0.197"x0.394" ;0=2,1=1.0000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '220u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 3.6791796 1.9500128 180 N 36 8 1
+TOP 1 3.4821796 1.9500128 180 N 32 26 2
+#
+# CMP 48
+CMP 12 1.9549954 1.3995916 90 N C19 CAP_Ceramic_Radial_Thru_0.200" ;0=2,1=0.3000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '0.1uF'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 1.9549954 1.4995916 90 N 36 12 1
+TOP 1 1.9549954 1.2995916 90 N 32 32 2
+#
+# CMP 49
+CMP 11 4.05 1.95 0 N C16 CAP_Al_Electrolytic_Radial_Thru_0.197"x0.394" ;0=2,1=1.0000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '220u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 3.9515 1.95 0 N 36 15 1
+TOP 1 4.1485 1.95 0 N 32 22 2
+#
+# CMP 50
+CMP 11 3.8448132 2.6170316 0 N C14 CAP_Al_Electrolytic_Radial_Thru_0.197"x0.394" ;0=2,1=1.0000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '470u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 3.7463132 2.6170316 0 N 14 2 1
+TOP 1 3.9433132 2.6170316 0 N 31 1 2
+#
+# CMP 51
+CMP 12 3.4766048 2.465373 90 N C13 CAP_Ceramic_Radial_Thru_0.200" ;0=2,1=0.3000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '47n'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 3.4766048 2.565373 90 N 14 0 1
+TOP 1 3.4766048 2.365373 90 N 13 0 2
+#
+# CMP 52
+CMP 11 4.1749552 3.0407096 0 N C12 CAP_Al_Electrolytic_Radial_Thru_0.197"x0.394" ;0=2,1=1.0000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '470u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 4.0764552 3.0407096 0 N 16 1 1
+TOP 1 4.2734552 3.0407096 0 N 3 1 2
+#
+# CMP 53
+CMP 12 4.1213328 3.394144 0 N C11 CAP_Ceramic_Radial_Thru_0.200" ;0=2,1=0.3000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '47n'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 4.0213328 3.394144 0 N 16 2 1
+TOP 1 4.2213328 3.394144 0 N 15 1 2
+#
+# CMP 54
+CMP 9 3.4215172 3.594504 90 N C10 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.197" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '1u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 3.4215172 3.644504 90 N 17 2 1
+TOP 1 3.4215172 3.544504 90 N 1 2 2
+#
+# CMP 55
+CMP 9 2.780218 2.5702308 0 N C9 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.197" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '1u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 2.730218 2.5702308 0 N 18 2 1
+TOP 1 2.830218 2.5702308 0 N 2 0 2
+#
+# CMP 56
+CMP 10 2.080218 3.3202308 0 N C8 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.248" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '10u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 2.030218 3.3202308 0 N 19 0 1
+TOP 1 2.130218 3.3202308 0 N 32 23 2
+#
+# CMP 57
+CMP 9 1.8518368 2.4518952 90 N C7 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.197" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '1u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 1.8518368 2.5018952 90 N 21 2 1
+TOP 1 1.8518368 2.4018952 90 N 20 1 2
+#
+# CMP 58
+CMP 9 2.294545 2.0470504 0 N C6 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.197" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '1u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 2.244545 2.0470504 0 N 23 1 1
+TOP 1 2.344545 2.0470504 0 N 22 1 2
+#
+# CMP 59
+CMP 9 1.3934722 1.9 180 N C4 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.197" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '1u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 1.4434722 1.9 180 N 25 1 1
+TOP 1 1.3434722 1.9 180 N 34 0 2
+#
+# CMP 60
+CMP 9 1.3934722 2.1611946 180 N C3 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.197" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '1u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 1.4434722 2.1611946 180 N 26 1 1
+TOP 1 1.3434722 2.1611946 180 N 33 0 2
+#
+# CMP 61
+CMP 10 3.05 1.35 90 N C1 CAP_Al_Electrolytic_Radial_Thru_0.098"x0.248" ;0=2,1=0.6000,5=0
+PRP Manufacturer ''
+PRP Manufacturer_P/N ''
+PRP Price ''
+PRP Value '10u'
+PRP Vendor ''
+PRP Vendor_P/N ''
+PRP Voltage '*val*'
+TOP 0 3.05 1.4 90 N 28 1 1
+TOP 1 3.05 1.3 90 N 30 1 2
+#

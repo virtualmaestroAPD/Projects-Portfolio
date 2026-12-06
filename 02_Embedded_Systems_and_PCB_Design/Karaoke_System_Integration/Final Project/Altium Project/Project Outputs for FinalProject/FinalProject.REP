@@ -1,0 +1,366 @@
+*************************************************************
+FileName = FinalProject.GBR
+AutoAperture = True
+*************************************************************
+Generating : Mechanical 13
+      File : FinalProject_Mechanical_13.gbr
+
+    Adding Layer      : Mechanical 13
+
+
+Used DCodes :
+    D65
+*************************************************************
+
+*************************************************************
+Generating : Top Overlay
+      File : FinalProject_Legend_Top.gbr
+
+    Adding Layer      : Top Overlay
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
+    D18
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 15
+      File : FinalProject_Mechanical_15.gbr
+
+    Adding Layer      : Mechanical 15
+
+
+Used DCodes :
+    D65
+    D66
+*************************************************************
+
+*************************************************************
+Generating : Top Solder
+      File : FinalProject_Soldermask_Top.gbr
+
+    Adding Layer      : Top Solder
+
+    Adding Layer      : M1 Top
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+*************************************************************
+
+*************************************************************
+Generating : Fabrication
+      File : FinalProject_Fabrication.gbr
+
+    Adding Layer      : Fabrication
+
+
+Used DCodes :
+    D10
+    D16
+    D31
+    D67
+    D68
+    D69
+    D70
+*************************************************************
+
+*************************************************************
+Generating : Board Outline
+      File : FinalProject_Board_Outline.gbr
+
+    Adding Layer      : Board Outline
+
+
+Used DCodes :
+    D64
+*************************************************************
+
+*************************************************************
+Generating : Bottom Paste
+      File : FinalProject_Paste_Bot.gbr
+
+    Adding Layer      : Bottom Paste
+
+    Adding Layer      : M4 Bottom
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Bottom Solder
+      File : FinalProject_Soldermask_Bot.gbr
+
+    Adding Layer      : Bottom Solder
+
+    Adding Layer      : M4 Bottom
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+*************************************************************
+
+*************************************************************
+Generating : M4 Bottom
+      File : FinalProject_Copper_Signal_Bot.gbr
+
+    Adding Layer      : M4 Bottom
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D17
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+*************************************************************
+
+*************************************************************
+Generating : M3 Layer 2
+      File : FinalProject_Copper_Plane_2.gbr
+
+    Adding Layer      : M3 Layer 2
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D17
+    D44
+    D45
+    D47
+    D48
+    D49
+    D50
+    D51
+    D53
+    D55
+    D56
+    D57
+    D58
+    D59
+    D60
+    D61
+    D62
+    D63
+*************************************************************
+
+*************************************************************
+Generating : M2 Plane 1
+      File : FinalProject_Copper_Plane_1.gbr
+
+    Adding Layer      : M2 Plane 1
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D17
+    D44
+    D45
+    D46
+    D47
+    D48
+    D49
+    D50
+    D51
+    D52
+    D53
+    D54
+    D55
+    D56
+    D57
+*************************************************************
+
+*************************************************************
+Generating : Top Pad Master
+      File : FinalProject_Pads_Top.gbr
+
+    Adding Layer      : M1 Top
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+*************************************************************
+
+*************************************************************
+Generating : Bottom Pad Master
+      File : FinalProject_Pads_Bot.gbr
+
+    Adding Layer      : M4 Bottom
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+*************************************************************
+
+*************************************************************
+Generating : Top Paste
+      File : FinalProject_Paste_Top.gbr
+
+    Adding Layer      : Top Paste
+
+    Adding Layer      : M1 Top
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 1
+      File : FinalProject_Mechanical_1.gbr
+
+    Adding Layer      : Mechanical 1
+
+
+Used DCodes :
+    D10
+    D64
+*************************************************************
+
+*************************************************************
+Generating : Keep-Out Layer
+      File : FinalProject_Keep-out.gbr
+
+    Adding Layer      : Keep-Out Layer
+
+
+Used DCodes :
+    D10
+    D64
+*************************************************************
+
+*************************************************************
+Generating : M1 Top
+      File : FinalProject_Copper_Signal_Top.gbr
+
+    Adding Layer      : M1 Top
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D17
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : FinalProject_Drawing_1.gbr
+
+    Adding Drill Pair : M1 Top-M4 Bottom
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D31
+    D71
+    D72
+    D73
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : FinalProject_Drillmap_1.gbr
+
+    Adding Drill Pair : M1 Top-M4 Bottom
+
+    Adding Layer      : Drill Guide
+
+
+Used DCodes :
+    D72
+*************************************************************
+
+*************************************************************
+Generating : Profile
+      File : FinalProject_Profile.gbr
+
+
+Used DCodes :
+    D74
+*************************************************************
+

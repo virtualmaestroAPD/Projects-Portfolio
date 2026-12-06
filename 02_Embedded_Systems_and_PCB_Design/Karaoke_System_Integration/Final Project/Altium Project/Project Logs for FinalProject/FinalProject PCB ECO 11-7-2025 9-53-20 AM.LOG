@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=Mic_Out Pin=U1-8
+Removed Pin From Net: NetName=NetC2_1 Pin=U1-9
+Removed Pin From Net: NetName=NetR2_2 Pin=U1-10
+Added Pin To Net: NetName=NetR2_2 Pin=U1-12
+Added Pin To Net: NetName=NetC2_1 Pin=U1-13
+Added Pin To Net: NetName=Mic_Out Pin=U1-14

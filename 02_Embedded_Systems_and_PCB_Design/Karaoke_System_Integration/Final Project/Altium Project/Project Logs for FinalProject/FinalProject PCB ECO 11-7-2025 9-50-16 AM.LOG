@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=NetR2_2 Pin=U1-5
+Removed Pin From Net: NetName=NetC2_1 Pin=U1-6
+Removed Pin From Net: NetName=Mic_Out Pin=U1-7
+Change Component Footprint: Designator=FD1 Old Footprint=#4 Mounting Hole-Footprint-1 New Footprint=#4 Mounting Hole-Footprint-1
+Change Component Footprint: Designator=FD2 Old Footprint=#4 Mounting Hole-Footprint-1 New Footprint=#4 Mounting Hole-Footprint-1
+Change Component Footprint: Designator=FD7 Old Footprint=#4 Mounting Hole-Footprint-1 New Footprint=#4 Mounting Hole-Footprint-1
+Change Component Footprint: Designator=FD8 Old Footprint=#4 Mounting Hole-Footprint-1 New Footprint=#4 Mounting Hole-Footprint-1
+Added Pin To Net: NetName=Mic_Out Pin=U1-8
+Added Pin To Net: NetName=NetC2_1 Pin=U1-9
+Added Pin To Net: NetName=NetR2_2 Pin=U1-10

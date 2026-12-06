@@ -1,0 +1,15 @@
+UNITS=INCH
+#Layer_Color=16711935
+#
+#Feature symbol names
+#
+$0 r20
+
+#
+#Feature attribute names
+#
+
+#
+#Layer features
+#
+L 1 1.95 1 2.95 0 P 0

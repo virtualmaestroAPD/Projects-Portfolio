@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: FinalProject.PcbDoc   11/10/2025  7:28:55 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : M1 Top to M4 Bottom
+ASCII RoundHoles File : FinalProject.TXT
+EIA File   : FinalProject.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.305mm)                                           Round             161       PTH        44.59inch (1132.46mm)
+T2      29mil (0.729mm)                                           Round             16        PTH        2.65inch (67.21mm)
+T3      30mil (0.762mm)                                           Round             38        PTH        13.59inch (345.10mm)
+T4      34mil (0.851mm)                                           Round             54        PTH        18.31inch (465.10mm)
+T5      34mil (0.864mm)                                           Round             8         PTH        2.22inch (56.43mm)
+T6      35mil (0.899mm)                                           Round             36        PTH        10.51inch (267.03mm)
+T7      51mil (1.29mm)                                            Round             3         PTH        0.20inch (5.08mm)
+T8      116mil (2.946mm)                                          Round             4         NPTH       10.10inch (256.54mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              320
+
+Total Processing Time (hh:mm:ss) : 00:00:00

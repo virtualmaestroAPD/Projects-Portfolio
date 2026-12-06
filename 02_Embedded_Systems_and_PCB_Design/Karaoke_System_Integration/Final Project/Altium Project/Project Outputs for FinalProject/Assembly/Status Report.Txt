@@ -1,0 +1,10 @@
+Output: Bill of Materials
+Type  : BOM
+From  : Variant [STANDARD CONFIG] of Project [FinalProject.PrjPcb]
+   Generated File[Bill of Materials-FinalProject(STANDARD CONFIG).xlsx]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 9:29:46 PM On 11/10/2025

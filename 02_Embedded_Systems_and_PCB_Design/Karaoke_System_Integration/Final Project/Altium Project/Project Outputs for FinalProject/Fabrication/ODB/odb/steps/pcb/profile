@@ -1,0 +1,16 @@
+UNITS=INCH
+#
+#Layer features
+#
+S P 0
+OB 1 1.05 I
+OS 1.05 1
+OS 4.95 1
+OS 5 1.05
+OS 5 3.95
+OS 4.95 4
+OS 1.05 4
+OS 1 3.95
+OS 1 1.05
+OE
+SE
