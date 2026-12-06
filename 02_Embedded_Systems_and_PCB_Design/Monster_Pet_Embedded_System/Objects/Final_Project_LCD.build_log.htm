@@ -1,0 +1,133 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.43.1.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Luis Ojeda Bosch
+GVSU
+User-based license: Keil MDK Community (non-commercial free of charge)
+Valid until: May 31 2033. Cached until: Dec 9 2025
+ 
+Tool Versions:
+Toolchain:       Keil MDK Community (non-commercial free of charge  Version: 5.43.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.24
+Assembler:       Armasm.exe V6.24
+Linker/Locator:  ArmLink.exe V6.24
+Library Manager: ArmAr.exe V6.24
+Hex Converter:   FromElf.exe V6.24
+CPU DLL:         SARMCM3.DLL V5.43.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.3.1.0
+Dialog DLL:      TCM.DLL V1.56.6.0
+ 
+<h2>Project:</h2>
+C:\Users\luiso\Documents\EGR326\Final_P_Miwui\Final_Project_1\Final_Project_LCD.uvprojx
+Project File Date:  11/30/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.24', folder: 'C:\Keil_v5\ARM\ARMCLANG\Bin'
+Rebuild target 'Target_1'
+compiling rtc.c...
+main.c(112): warning: variable 'mood_ms' set but not used [-Wunused-but-set-variable]
+  112 |     uint32_t mood_ms         = 0;
+      |              ^
+main.c(113): warning: variable 'last_hall_relax' set but not used [-Wunused-but-set-variable]
+  113 |     uint8_t  last_hall_relax = 0;
+      |              ^
+2 warnings generated.
+compiling main.c...
+compiling ILI9341.c...
+compiling pet_logic.c...
+compiling RccConfig.c...
+compiling delay.c...
+spi.c(99): warning: variable 'temp' set but not used [-Wunused-but-set-variable]
+   99 |     uint8_t temp = SPI1->DR;
+      |             ^
+1 warning generated.
+compiling spi.c...
+compiling gpio.c...
+compiling i2c.c...
+pet_display.c(10): warning: In file included from...
+.\my_photos.h(69): warning: 'DORMIDO_HEIGHT' macro redefined [-Wmacro-redefined]
+   69 | #define DORMIDO_HEIGHT 100
+      |         ^
+.\my_photos.h(66): note: previous definition is here
+   66 | #define DORMIDO_HEIGHT 50
+      |         ^
+.\my_photos.h(70): warning: 'DORMIDO_WIDTH' macro redefined [-Wmacro-redefined]
+   70 | #define DORMIDO_WIDTH 100
+      |         ^
+.\my_photos.h(67): note: previous definition is here
+   67 | #define DORMIDO_WIDTH 50
+      |         ^
+2 warnings generated.
+compiling pet_display.c...
+compiling menu.c...
+compiling Watchdog.c...
+compiling photoresistor.c...
+compiling Seven_Segment.c...
+compiling stepper.c...
+compiling hall_sensor.c...
+compiling proximity.c...
+compiling retarget_io.c...
+compiling buzzer.c...
+compiling servo.c...
+assembling startup_stm32f446xx.s...
+compiling system_stm32f4xx.c...
+linking...
+Program Size: Code=21056 RO-data=62820 RW-data=16 ZI-data=1664  
+".\Objects\Final_Project_LCD.axf" - 0 Error(s), 5 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.2.0.pack
+                ARM::CMSIS@6.2.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.1
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.ARM_Compiler.1.7.2.pack
+                Keil::ARM_Compiler@1.7.2
+                Keil ARM Compiler extensions for ARM Compiler 5 and ARM Compiler 6
+   * Component: STDERR Variant: ITM Version: 1.2.0
+   * Component: STDIN Variant: ITM Version: 1.2.0
+   * Component: STDOUT Variant: ITM Version: 1.2.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.2.17.1.pack
+                Keil::STM32F4xx_DFP@2.17.1
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+   * Component: Startup Version: 2.6.3
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_Target_1
+  C:/Users/luiso/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include
+  C:/Users/luiso/AppData/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.1
+
+   * Component: Keil::Compiler&ARM Compiler:I/O:STDERR&ITM@1.2.0
+      Source file:   Source/retarget_io.c
+
+   * Component: Keil::Compiler&ARM Compiler:I/O:STDIN&ITM@1.2.0
+      Source file:   Source/retarget_io.c
+
+   * Component: Keil::Compiler&ARM Compiler:I/O:STDOUT&ITM@1.2.0
+      Source file:   Source/retarget_io.c
+
+   * Component: Keil::Device:Startup@2.6.3
+      Source file:   Drivers/CMSIS/Device/ST/STM32F4xx/Source/Templates/arm/startup_stm32f446xx.s
+      Source file:   MDK/Device/Source/ARM/STM32F4xx_OTP.s
+      Source file:   MDK/Device/Source/ARM/STM32F446xx_OPT.s
+      Include file:  Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+      Source file:   Drivers/CMSIS/Device/ST/STM32F4xx/Source/Templates/system_stm32f4xx.c
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>

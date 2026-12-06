@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp.sp
+".\objects\pet_logic.o"
+".\objects\main.o"
+".\objects\ili9341.o"
+".\objects\rccconfig.o"
+".\objects\spi.o"
+".\objects\pet_display.o"
+".\objects\delay.o"
+".\objects\gpio.o"
+".\objects\menu.o"
+".\objects\rtc.o"
+".\objects\i2c.o"
+".\objects\watchdog.o"
+".\objects\seven_segment.o"
+".\objects\photoresistor.o"
+".\objects\hall_sensor.o"
+".\objects\proximity.o"
+".\objects\stepper.o"
+".\objects\buzzer.o"
+".\objects\servo.o"
+".\objects\retarget_io.o"
+".\objects\startup_stm32f446xx.o"
+".\objects\system_stm32f4xx.o"
+--strict --scatter ".\Objects\Final_Project_LCD.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\Final_Project_LCD.map" -o .\Objects\Final_Project_LCD.axf
