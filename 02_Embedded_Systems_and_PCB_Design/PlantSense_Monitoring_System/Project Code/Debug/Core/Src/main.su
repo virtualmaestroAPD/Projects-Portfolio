@@ -1,0 +1,12 @@
+../Core/Src/main.c:80:5:main	136	static
+../Core/Src/main.c:147:6:SystemClock_Config	96	static
+../Core/Src/main.c:188:13:MX_ADC1_Init	24	static
+../Core/Src/main.c:245:13:MX_I2C2_Init	8	static
+../Core/Src/main.c:293:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:341:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:369:6:print_uart	16	static
+../Core/Src/main.c:376:6:SHT30_Read	48	static
+../Core/Src/main.c:396:6:PrintMenu	8	static
+../Core/Src/main.c:405:6:ParseCommand	256	static
+../Core/Src/main.c:437:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/main.c:465:6:Error_Handler	8	static,ignoring_inline_asm
