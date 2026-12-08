@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=VBUS Pin=P2-1
+Removed Pin From Net: NetName=+3.3V Pin=P2-2
+Removed Pin From Net: NetName=GND Pin=P2-3
+Added Pin To Net: NetName=GND Pin=P2-1
+Added Pin To Net: NetName=VBUS Pin=P2-2
+Added Pin To Net: NetName=+3.3V Pin=P2-3
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

@@ -1,0 +1,70 @@
+Removed Pin From Net: NetName=+3.3V Pin=U2-1
+Removed Pin From Net: NetName=GND Pin=U2-2
+Removed Pin From Net: NetName=GND Pin=U3-2
+Removed Pin From Net: NetName=GND Pin=U4-2
+Removed Pin From Net: NetName=NRST Pin=U5-1
+Removed Pin From Net: NetName=GND Pin=U5-2
+Removed Member From Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=U2
+Removed Member From Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=U3
+Removed Member From Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=U4
+Removed Member From Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=U5
+Added Component: Designator=D1(TVS_ESD9D5.0ST5G)
+Add component (AddParameter): Name = "Availability"; Value = "Good"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESD9D5.0ST5G/ON%20Semiconductor/view-part/475541/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESD9D5.0ST5G"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-923-2 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/ESD9D5.0ST5G/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESD9D5.0ST5G/ON%20Semiconductor/view-part/475541/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D2(TVS_ESD9D5.0ST5G)
+Add component (AddParameter): Name = "Availability"; Value = "Good"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESD9D5.0ST5G/ON%20Semiconductor/view-part/475541/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESD9D5.0ST5G"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-923-2 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/ESD9D5.0ST5G/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESD9D5.0ST5G/ON%20Semiconductor/view-part/475541/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D3(TVS_ESD9D5.0ST5G)
+Add component (AddParameter): Name = "Availability"; Value = "Good"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESD9D5.0ST5G/ON%20Semiconductor/view-part/475541/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESD9D5.0ST5G"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-923-2 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/ESD9D5.0ST5G/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESD9D5.0ST5G/ON%20Semiconductor/view-part/475541/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D4(TVS_ESD9D5.0ST5G)
+Add component (AddParameter): Name = "Availability"; Value = "Good"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESD9D5.0ST5G/ON%20Semiconductor/view-part/475541/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESD9D5.0ST5G"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-923-2 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/ESD9D5.0ST5G/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESD9D5.0ST5G/ON%20Semiconductor/view-part/475541/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=+3.3V Pin=D1-2
+Added Pin To Net: NetName=GND Pin=D2-1
+Added Pin To Net: NetName=GND Pin=D3-1
+Added Pin To Net: NetName=GND Pin=D4-1
+Added Pin To Net: NetName=NRST Pin=D4-2
+Added Pin To Net: NetName=NetD2_2 Pin=D2-2
+Added Pin To Net: NetName=NetD2_2 Pin=P1-2
+Added Pin To Net: NetName=NetD2_2 Pin=R5-1
+Added Net: Name=NetD2_2
+Added Pin To Net: NetName=NetD3_2 Pin=D3-2
+Added Pin To Net: NetName=NetD3_2 Pin=P1-1
+Added Pin To Net: NetName=NetD3_2 Pin=R6-1
+Added Net: Name=NetD3_2
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component D1 ESD9D5.0ST5G
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component D2 ESD9D5.0ST5G
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component D3 ESD9D5.0ST5G
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component D4 ESD9D5.0ST5G
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component P1 Header 4
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

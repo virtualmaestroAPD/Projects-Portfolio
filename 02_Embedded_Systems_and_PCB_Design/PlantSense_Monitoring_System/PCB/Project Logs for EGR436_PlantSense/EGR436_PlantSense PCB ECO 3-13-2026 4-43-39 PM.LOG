@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=GND Pin=S1-1
+Removed Pin From Net: NetName=NRST Pin=S1-2
+Removed Member From Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=S1
+Added Component: Designator=U?(SWITCH_03211B)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "CW Industries"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GPTS203211B"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=U?-1
+Added Pin To Net: NetName=NRST Pin=U?-6
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component U? GPTS203211B
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

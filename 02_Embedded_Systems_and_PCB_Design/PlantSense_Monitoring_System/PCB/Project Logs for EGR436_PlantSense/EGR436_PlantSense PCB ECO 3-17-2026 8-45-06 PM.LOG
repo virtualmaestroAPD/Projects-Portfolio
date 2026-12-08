@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=VBUS Pin=P2-1
+Removed Pin From Net: NetName=GND Pin=P2-2
+Removed Pin From Net: NetName=+3.3V Pin=P2-3
+Change Component Footprint: Designator=P2 Old Footprint=HDR1X3 New Footprint=HDR1X2
+Change Component Comment : Designator=P2 Old Comment=Header 3 New Comment=Header 2
+Added Pin To Net: NetName=GND Pin=P2-1
+Added Pin To Net: NetName=+3.3V Pin=P2-2
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component D1 ESD9D5.0ST5G
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component D2 ESD9D5.0ST5G
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component D3 ESD9D5.0ST5G
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component D4 ESD9D5.0ST5G
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component J1 2171790001
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component P1 Header 4
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component P4 Header 2
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component S1 TS02-66-50-BK-260-LCR-D
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

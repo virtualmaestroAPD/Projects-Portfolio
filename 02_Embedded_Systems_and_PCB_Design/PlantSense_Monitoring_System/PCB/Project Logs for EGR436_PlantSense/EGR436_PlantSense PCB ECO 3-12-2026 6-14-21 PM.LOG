@@ -1,0 +1,23 @@
+Added Pin To Net: NetName=BT_RX Pin=P3-1
+Added Pin To Net: NetName=BT_RX Pin=U1-14
+Added Net: Name=BT_RX
+Added Pin To Net: NetName=BT_TX Pin=P3-2
+Added Pin To Net: NetName=BT_TX Pin=U1-13
+Added Net: Name=BT_TX
+Added Pin To Net: NetName=I2C1_SCL Pin=R1-1
+Added Pin To Net: NetName=I2C1_SCL Pin=U1-47
+Added Pin To Net: NetName=I2C1_SCL Pin=U6-1
+Added Net: Name=I2C1_SCL
+Added Pin To Net: NetName=I2C1_SDA Pin=R2-1
+Added Pin To Net: NetName=I2C1_SDA Pin=U1-46
+Added Pin To Net: NetName=I2C1_SDA Pin=U6-2
+Added Net: Name=I2C1_SDA
+Added Pin To Net: NetName=I2C2_SCL Pin=R4-1
+Added Pin To Net: NetName=I2C2_SCL Pin=U1-18
+Added Pin To Net: NetName=I2C2_SCL Pin=U7-4
+Added Net: Name=I2C2_SCL
+Added Pin To Net: NetName=I2C2_SDA Pin=R3-1
+Added Pin To Net: NetName=I2C2_SDA Pin=U1-17
+Added Pin To Net: NetName=I2C2_SDA Pin=U7-1
+Added Net: Name=I2C2_SDA
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

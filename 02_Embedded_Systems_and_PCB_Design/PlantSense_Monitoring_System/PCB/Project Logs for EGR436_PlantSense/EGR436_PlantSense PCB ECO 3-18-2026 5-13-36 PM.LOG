@@ -1,0 +1,10 @@
+Add Component: Footprint Not Found 2171790001_MOL
+Add Pin To Net: Unknown Pin: Pin J1-A1/B12
+Add Pin To Net: Unknown Pin: Pin J1-A4/B9
+Add Pin To Net: Unknown Pin: Pin J1-A5
+Add Pin To Net: Unknown Pin: Pin J1-B1/A12
+Add Pin To Net: Unknown Pin: Pin J1-B4/A9
+Add Pin To Net: Unknown Pin: Pin J1-B5
+Added Pin To Net: NetName=+3.3V Pin=P2-2
+Add Class Member: Failed to add class member : Component J1 2171790001
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

@@ -1,0 +1,14 @@
+Added Component: Designator=J1(2171790001_MOL)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Molex Connector Corporation"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "2171790001"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J1-A1/B12
+Added Pin To Net: NetName=VBUS Pin=J1-A4/B9
+Added Pin To Net: NetName=NetJ1_A5 Pin=J1-A5
+Added Pin To Net: NetName=GND Pin=J1-B1/A12
+Added Pin To Net: NetName=VBUS Pin=J1-B4/A9
+Added Pin To Net: NetName=NetJ1_B5 Pin=J1-B5
+Added Member To Class: ClassName=U_[EGR436_PlantSense] PowerManagment Member=Component J1 2171790001
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

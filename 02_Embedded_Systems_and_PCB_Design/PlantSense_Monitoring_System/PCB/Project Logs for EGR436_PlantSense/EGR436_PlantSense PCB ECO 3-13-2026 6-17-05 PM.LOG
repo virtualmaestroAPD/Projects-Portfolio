@@ -1,0 +1,19 @@
+Change Component Footprint: Designator=R5 Old Footprint=RES_1220_SUS New Footprint=RESC1005X40N
+Change Component Footprint: Designator=R6 Old Footprint=RES_1220_SUS New Footprint=RESC1005X40N
+Change Component Comment : Designator=R5 Old Comment=RR1220Q-49R9-D-M New Comment=RR0510R-49R9-D
+Change Component Comment : Designator=R6 Old Comment=RR1220Q-49R9-D-M New Comment=RR0510R-49R9-D
+Change component parameters: Designator = "R5" ("R5"); Footprint = "RES_1220_SUS"; UniqueID = "\SWTXQJJJ" ("\SWTXQJJJ")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RR0510R-49R9-D/Susumu/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Susumu"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "RR0510R-49R9-D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "1005 Panasonic Electronic Components"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RR0510R-49R9-D/Susumu/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R6" ("R6"); Footprint = "RES_1220_SUS"; UniqueID = "\QEMGCXSJ" ("\QEMGCXSJ")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RR0510R-49R9-D/Susumu/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Susumu"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "RR0510R-49R9-D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "1005 Panasonic Electronic Components"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RR0510R-49R9-D/Susumu/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

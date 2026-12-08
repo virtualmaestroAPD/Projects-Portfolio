@@ -1,0 +1,20 @@
+Removed Pin From Net: NetName=NetP3_2 Pin=U1-13
+Removed Pin From Net: NetName=NetP3_1 Pin=U1-14
+Removed Pin From Net: NetName=NetR1_1 Pin=U6-1
+Removed Pin From Net: NetName=NetR2_1 Pin=U6-2
+Removed Pin From Net: NetName=NetR3_1 Pin=U7-1
+Removed Pin From Net: NetName=NetR4_1 Pin=U7-4
+Added Pin To Net: NetName=NetU1_13 Pin=U1-13
+Added Net: Name=NetU1_13
+Added Pin To Net: NetName=NetU1_14 Pin=U1-14
+Added Net: Name=NetU1_14
+Added Pin To Net: NetName=NetU6_1 Pin=U6-1
+Added Net: Name=NetU6_1
+Added Pin To Net: NetName=NetU6_2 Pin=U6-2
+Added Net: Name=NetU6_2
+Added Pin To Net: NetName=NetU7_1 Pin=U7-1
+Added Net: Name=NetU7_1
+Added Pin To Net: NetName=NetU7_4 Pin=U7-4
+Added Net: Name=NetU7_4
+Change Class Name : Old Net Name=[EGR436_PlantSense] Sensors&Various New Net Name=U_[EGR436_PlantSense] Sensors&Various
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

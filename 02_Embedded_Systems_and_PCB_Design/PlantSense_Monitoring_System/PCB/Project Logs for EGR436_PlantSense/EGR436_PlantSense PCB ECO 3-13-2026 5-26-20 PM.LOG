@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=SWCLK_PIN Pin=R5-2
+Removed Pin From Net: NetName=SWDIO_PIN Pin=R6-2
+Added Pin To Net: NetName=SWDIO_PIN Pin=R5-2
+Added Pin To Net: NetName=SWCLK_PIN Pin=R6-2
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component J1 2171790001
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

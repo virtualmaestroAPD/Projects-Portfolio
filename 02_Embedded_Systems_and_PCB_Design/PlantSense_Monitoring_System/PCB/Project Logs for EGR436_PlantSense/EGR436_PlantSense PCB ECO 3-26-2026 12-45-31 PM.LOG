@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=+3.3V Pin=P5-1
+Added Pin To Net: NetName=PR_HIGH Pin=P5-1
+Added Pin To Net: NetName=PR_HIGH Pin=U1-25
+Added Net: Name=PR_HIGH
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

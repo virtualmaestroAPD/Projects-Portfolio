@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=GND Pin=P2-1
+Removed Pin From Net: NetName=GND Pin=R5-2
+Removed Pin From Net: NetName=GND Pin=R6-2
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=GND Pin=U?-1
+Removed Pin From Net: NetName=NRST Pin=U?-6
+Removed Member From Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=U?
+Added Component: Designator=S?(SW_TS02-66-50-BK-260-LCR-D)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TS02-66-50-BK-260-LCR-D/Same+Sky/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Same Sky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TS02-66-50-BK-260-LCR-D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TS02-66-50-BK-260-LCR-D/Same+Sky/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NRST Pin=S?-2
+Added Pin To Net: NetName=GND Pin=S?-3
+Added Member To Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=Component S? TS02-66-50-BK-260-LCR-D
+Added Room: Name=[EGR436_PlantSense] TOP SHEET

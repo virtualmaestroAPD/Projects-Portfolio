@@ -1,0 +1,72 @@
+Removed Pin From Net: NetName=GND Pin=C8-1
+Removed Pin From Net: NetName=+3.3V Pin=C8-2
+Removed Pin From Net: NetName=BT_RX Pin=P3-1
+Removed Pin From Net: NetName=BT_TX Pin=P3-2
+Removed Pin From Net: NetName=GND Pin=P3-3
+Removed Pin From Net: NetName=+3.3V Pin=P3-4
+Removed Pin From Net: NetName=+3.3V Pin=R1-2
+Removed Pin From Net: NetName=+3.3V Pin=R9-1
+Removed Pin From Net: NetName=+3.3V Pin=U6-3
+Removed Pin From Net: NetName=GND Pin=U6-6
+Removed Member From Class: ClassName=U_[EGR436_PlantSense] Sensors&Various Member=C8
+Removed Member From Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=R1
+Removed Member From Class: ClassName=[EGR436_PlantSense] TOP SHEET Member=R2
+Removed Member From Class: ClassName=U_[EGR436_PlantSense] Sensors&Various Member=R9
+Removed Member From Class: ClassName=U_[EGR436_PlantSense] Sensors&Various Member=U6
+Change Component Footprint: Designator=R1 Old Footprint=0603RES New Footprint=0402RES
+Change Component Footprint: Designator=R2 Old Footprint=0603RES New Footprint=PHODET_PDV-P8103
+Change Component Footprint: Designator=P3 Old Footprint=HDR1X4 New Footprint=HDR1X6
+Change Component Comment : Designator=P3 Old Comment=Header 4 New Comment=Header 6
+Change Component Comment : Designator=R2 Old Comment=R0603 New Comment=PDV-P8103
+Change Component Comment : Designator=R1 Old Comment=R0603 New Comment=R0402
+Change component parameters: Designator = "R3" ("R3"); Footprint = "0603RES"; UniqueID = "\ZSPPOAYU" ("\ZSPPOAYU")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7k"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R4" ("R4"); Footprint = "0603RES"; UniqueID = "\IOYWGOBV" ("\IOYWGOBV")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7k"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R1" ("R1"); Footprint = "0603RES"; UniqueID = "\SIBMRPJX\MBZHWADL" ("\SIBMRPJX\MBZHWADL")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R2" ("R2"); Footprint = "0603RES"; UniqueID = "\SIBMRPJX\DGUCYCYG" ("\SIBMRPJX\DGUCYCYG")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/PDV-P8103/Advanced+Photonix/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Advanced Photonix"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "PDV-P8103"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "Radial Advanced Photonix"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PDV-P8103/Advanced+Photonix/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=BT_RX Pin=P3-2
+Added Pin To Net: NetName=BT_TX Pin=P3-4
+Added Pin To Net: NetName=GND Pin=P3-5
+Added Pin To Net: NetName=+3.3V Pin=P3-6
+Added Pin To Net: NetName=GND Pin=R1-1
+Added Pin To Net: NetName=PR_ADC Pin=R1-2
+Added Pin To Net: NetName=PR_ADC Pin=R2-1
+Added Pin To Net: NetName=PR_ADC Pin=U1-24
+Added Net: Name=PR_ADC
+Added Member To Class: ClassName=U_[EGR436_PlantSense] Sensors&Various Member=Component R1 R0402
+Added Member To Class: ClassName=U_[EGR436_PlantSense] Sensors&Various Member=Component R2 PDV-P8103
+Added Room: Name=[EGR436_PlantSense] TOP SHEET
